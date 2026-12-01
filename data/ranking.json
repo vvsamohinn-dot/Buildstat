@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "last_verified": "2026-11-30",
+    "last_verified": "2026-12-01",
     "review_queue_count": 4
   },
   "companies": [
@@ -16,11 +16,11 @@
       "comparability_group": "cumulative_area",
       "metrics": {
         "area": {
-          "value": 19136341,
+          "value": 19263547,
           "unit": "м²",
           "currency": null,
-          "period": "с 2016 по 2026-11-30",
-          "verified_at": "2026-11-30",
+          "period": "с 2016 по 2026-12-01",
+          "verified_at": "2026-12-01",
           "source_url": "https://erzrf.ru/top-zastroyshchikov/rf?topType=4"
         },
         "objects": {
@@ -65,19 +65,19 @@
       "comparability_group": "cumulative_area",
       "metrics": {
         "area": {
-          "value": 9961691,
+          "value": 10037904,
           "unit": "м²",
           "currency": null,
-          "period": "с 2016 по 2026-11-30",
-          "verified_at": "2026-11-30",
+          "period": "с 2016 по 2026-12-01",
+          "verified_at": "2026-12-01",
           "source_url": "https://erzrf.ru/top-zastroyshchikov/rf?topType=4"
         },
         "objects": {
-          "value": 829,
+          "value": 834,
           "unit": "домов",
           "currency": null,
-          "period": "с 2016 по 2026-11-30",
-          "verified_at": "2026-11-30",
+          "period": "с 2016 по 2026-12-01",
+          "verified_at": "2026-12-01",
           "source_url": "https://erzrf.ru/top-zastroyshchikov/rf?topType=4"
         },
         "valuation": {
@@ -119,8 +119,8 @@
           "value": 7115982,
           "unit": "м²",
           "currency": null,
-          "period": "с 2016 по 2026-11-30",
-          "verified_at": "2026-11-30",
+          "period": "с 2016 по 2026-12-01",
+          "verified_at": "2026-12-01",
           "source_url": "https://erzrf.ru/top-zastroyshchikov/rf?topType=4"
         },
         "objects": {
@@ -149,19 +149,19 @@
       "comparability_group": "cumulative_area",
       "metrics": {
         "area": {
-          "value": 7040723,
+          "value": 7091556,
           "unit": "м²",
           "currency": null,
-          "period": "с 2016 по 2026-11-30",
-          "verified_at": "2026-11-30",
+          "period": "с 2016 по 2026-12-01",
+          "verified_at": "2026-12-01",
           "source_url": "https://erzrf.ru/top-zastroyshchikov/rf?topType=4"
         },
         "objects": {
-          "value": 601,
+          "value": 605,
           "unit": "домов",
           "currency": null,
-          "period": "с 2016 по 2026-11-30",
-          "verified_at": "2026-11-30",
+          "period": "с 2016 по 2026-12-01",
+          "verified_at": "2026-12-01",
           "source_url": "https://erzrf.ru/top-zastroyshchikov/rf?topType=4"
         },
         "valuation": {
@@ -200,11 +200,11 @@
       "comparability_group": "cumulative_area",
       "metrics": {
         "area": {
-          "value": 4913463,
+          "value": 4922892,
           "unit": "м²",
           "currency": null,
-          "period": "с 2016 по 2026-11-30",
-          "verified_at": "2026-11-30",
+          "period": "с 2016 по 2026-12-01",
+          "verified_at": "2026-12-01",
           "source_url": "https://erzrf.ru/top-zastroyshchikov/rf?topType=4"
         },
         "objects": {
@@ -231,7 +231,24 @@
         "Многоквартирные дома"
       ],
       "comparability_group": "cumulative_area",
-      "metrics": {},
+      "metrics": {
+        "area": {
+          "value": 2169699,
+          "unit": "м²",
+          "currency": null,
+          "period": "с 2016 по 2026-12-01",
+          "verified_at": "2026-12-01",
+          "source_url": "https://erzrf.ru/top-zastroyshchikov/rf?topType=4"
+        },
+        "objects": {
+          "value": 148,
+          "unit": "домов",
+          "currency": null,
+          "period": "с 2016 по 2026-12-01",
+          "verified_at": "2026-12-01",
+          "source_url": "https://erzrf.ru/top-zastroyshchikov/rf?topType=4"
+        }
+      },
       "sources": [
         {
           "title": "ЕРЗ — рейтинг по вводу жилья",
@@ -251,11 +268,11 @@
       "comparability_group": "cumulative_area",
       "metrics": {
         "area": {
-          "value": 2562894,
+          "value": 2574900,
           "unit": "м²",
           "currency": null,
-          "period": "с 2016 по 2026-11-30",
-          "verified_at": "2026-11-30",
+          "period": "с 2016 по 2026-12-01",
+          "verified_at": "2026-12-01",
           "source_url": "https://erzrf.ru/top-zastroyshchikov/rf?topType=4"
         },
         "objects": {
